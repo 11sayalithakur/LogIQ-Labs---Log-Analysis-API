@@ -1,0 +1,7 @@
+2025-05-07 10:00:00	INFO	UserAuth	User 'john.doe' logged in successfully.
+2025-05-07 10:00:15	WARNING	GeoIP	Could not resolve IP address '192.168.1.100'.
+2025-05-07 10:00:20	ERROR	Payment	Transaction failed for user 'jane.doe'.
+2025-05-07 10:00:25	INFO	UserAuth	User 'alice.smith' logged out.
+2025-05-07 10:00:30	INFO	Payment	Transaction successful for user 'john.doe'.
+2025-05-07 10:00:35	ERROR	UserAuth	Login failed for user 'unknown'.
+2025-05-07 10:00:40	INFO	GeoIP	IP address '192.168.1.101' resolved to US.
